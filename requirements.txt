@@ -7,7 +7,7 @@ jinja2
 pydyf==0.10.0
 rich
 rich_argparse
-WeasyPrint==61.2
+WeasyPrint==68.0
 
 # Frameworks específicos
 customtkinter
